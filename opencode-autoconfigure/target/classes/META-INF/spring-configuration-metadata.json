@@ -1,0 +1,74 @@
+{
+  "groups": [
+    {
+      "name": "management.endpoint.opencode",
+      "type": "com.xie.opencode.autoconfigure.endpoint.OpenCodeEndpoint",
+      "sourceType": "com.xie.opencode.autoconfigure.endpoint.OpenCodeEndpoint"
+    },
+    {
+      "name": "opencode",
+      "type": "com.xie.opencode.autoconfigure.properties.OpenCodeProperties",
+      "sourceType": "com.xie.opencode.autoconfigure.properties.OpenCodeProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "management.endpoint.opencode.access",
+      "type": "org.springframework.boot.actuate.endpoint.Access",
+      "description": "Permitted level of access for the opencode endpoint.",
+      "sourceType": "com.xie.opencode.autoconfigure.endpoint.OpenCodeEndpoint",
+      "defaultValue": "unrestricted"
+    },
+    {
+      "name": "management.endpoint.opencode.cache.time-to-live",
+      "type": "java.time.Duration",
+      "description": "Maximum time that a response can be cached.",
+      "sourceType": "com.xie.opencode.autoconfigure.endpoint.OpenCodeEndpoint",
+      "defaultValue": "0ms"
+    },
+    {
+      "name": "opencode.connect-timeout",
+      "type": "java.time.Duration",
+      "sourceType": "com.xie.opencode.autoconfigure.properties.OpenCodeProperties",
+      "defaultValue": "5s"
+    },
+    {
+      "name": "opencode.directory",
+      "type": "java.lang.String",
+      "sourceType": "com.xie.opencode.autoconfigure.properties.OpenCodeProperties"
+    },
+    {
+      "name": "opencode.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.xie.opencode.autoconfigure.properties.OpenCodeProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "opencode.host",
+      "type": "java.lang.String",
+      "sourceType": "com.xie.opencode.autoconfigure.properties.OpenCodeProperties",
+      "defaultValue": "127.0.0.1"
+    },
+    {
+      "name": "opencode.port",
+      "type": "java.lang.Integer",
+      "sourceType": "com.xie.opencode.autoconfigure.properties.OpenCodeProperties",
+      "defaultValue": 4096
+    },
+    {
+      "name": "opencode.read-timeout",
+      "type": "java.time.Duration",
+      "sourceType": "com.xie.opencode.autoconfigure.properties.OpenCodeProperties",
+      "defaultValue": "5m"
+    },
+    {
+      "name": "opencode.workspace",
+      "type": "java.lang.String",
+      "sourceType": "com.xie.opencode.autoconfigure.properties.OpenCodeProperties"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}

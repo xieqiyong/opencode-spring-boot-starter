@@ -1,0 +1,12 @@
+com\xie\opencode\autoconfigure\endpoint\OpenCodeEndpoint.class
+com\xie\opencode\autoconfigure\service\DefaultSessionManager.class
+com\xie\opencode\autoconfigure\OpenCodeAutoConfiguration.class
+com\xie\opencode\autoconfigure\properties\OpenCodeProperties.class
+META-INF\spring-configuration-metadata.json
+com\xie\opencode\autoconfigure\client\DefaultOpenCodeClient.class
+com\xie\opencode\autoconfigure\client\DefaultEventStreamAdapter$1.class
+com\xie\opencode\autoconfigure\service\DefaultOpenCodeChatService.class
+com\xie\opencode\autoconfigure\client\DefaultEventStreamAdapter.class
+com\xie\opencode\autoconfigure\service\DefaultOpenCodeServerProbe.class
+com\xie\opencode\autoconfigure\client\DefaultEventStreamAdapter$2.class
+com\xie\opencode\autoconfigure\process\DefaultOpenCodeProcessManager.class

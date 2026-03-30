@@ -1,0 +1,14 @@
+com\xie\opencode\sample\dto\SendPromptCommand.class
+com\xie\opencode\sample\dto\ChatMessageCommand.class
+com\xie\opencode\sample\dto\CreateSessionCommand.class
+com\xie\opencode\sample\dto\ChatBootstrapView.class
+com\xie\opencode\sample\dto\ChatConversationCreateCommand.class
+com\xie\opencode\sample\dto\ChatAuthCommand.class
+com\xie\opencode\sample\dto\RunPromptCommand.class
+com\xie\opencode\sample\dto\ChatPreferencesCommand.class
+com\xie\opencode\sample\dto\ChatConversationView.class
+com\xie\opencode\sample\controller\OpenCodeProxyController.class
+com\xie\opencode\sample\OpenCodeChatApplication.class
+com\xie\opencode\sample\dto\ChatMessageView.class
+com\xie\opencode\sample\dto\ChatConversationSummaryView.class
+com\xie\opencode\sample\dto\ApiResponse.class

@@ -1,0 +1,14 @@
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\controller\OpenCodeProxyController.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\dto\ApiResponse.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\dto\ChatAuthCommand.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\dto\ChatBootstrapView.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\dto\ChatConversationCreateCommand.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\dto\ChatConversationSummaryView.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\dto\ChatConversationView.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\dto\ChatMessageCommand.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\dto\ChatMessageView.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\dto\ChatPreferencesCommand.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\dto\CreateSessionCommand.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\dto\RunPromptCommand.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\dto\SendPromptCommand.java
+E:\ai-work\opencode-star\api\src\main\java\com\xie\opencode\sample\OpenCodeChatApplication.java
